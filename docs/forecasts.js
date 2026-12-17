@@ -290,7 +290,7 @@ function quarterly_fx_rate(hedge_json, key) {
     ========================================================================= */
     plot_forecasts(charts, 'forecasts.json', 'forecast_chart', '-05-31', null)
     var archived = {
-        '2025_26': null,
+        '2025_26': 9.69,
         '2024_25': 10.16,
         '2023_24': 7.83,
         '2022_23': 8.22,
