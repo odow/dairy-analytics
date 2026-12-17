@@ -3,9 +3,9 @@
     "current_season": "2026",
     "start_date": "2026-05-01",
     "estimates": [{
-        "fx_min": 0.56,
-        "fx_max": 0.61,
-        "cost_min": 2.4,
+        "fx_min": 0.55,
+        "fx_max": 0.59,
+        "cost_min": 2.5,
         "cost_max": 2.9,
         "default_prior": 7.5,
         "default_prior_weight": 0.0,
